@@ -1943,7 +1943,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "\nA small town you saved from the Red Devils, a faction of desert goblins. The town used to be blessed with flowing water and greenery, but the expanding desert has consumed its natural resources, leaving it a sandy dustbowl.\n\n[Source: World Anvil map](https://www.worldanvil.com/w/de-drakengardt-thatoneguydan/map/c038ed2f-7342-4f4b-a876-027c3d648ff1)\n",
+        "markdown": "A small town you saved from the Red Devils, a faction of desert goblins. The town used to be blessed with flowing water and greenery, but the expanding desert has consumed its natural resources, leaving it a sandy dustbowl.",
         "pageId": "dry-reach",
         "segmentIndex": 0
       },
@@ -4378,7 +4378,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "\nA small town you saved from the Red Devils, a faction of desert goblins. The town used to be blessed with flowing water and greenery, but the expanding desert has consumed its natural resources, leaving it a sandy dustbowl.\n\n[Source: World Anvil map](https://www.worldanvil.com/w/de-drakengardt-thatoneguydan/map/c038ed2f-7342-4f4b-a876-027c3d648ff1)\n",
+          "markdown": "A small town you saved from the Red Devils, a faction of desert goblins. The town used to be blessed with flowing water and greenery, but the expanding desert has consumed its natural resources, leaving it a sandy dustbowl.",
           "playerIds": []
         }
       ],
@@ -4391,7 +4391,7 @@
         }
       ],
       "title": "Dry Reach",
-      "updatedAt": "2026-11-28T15:00:26.234Z"
+      "updatedAt": "2026-11-30T14:41:08.102Z"
     },
     {
       "categories": [
