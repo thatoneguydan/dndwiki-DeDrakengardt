@@ -2024,7 +2024,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "\nA decently large port town. Home to Voyager Rail Co., the organization responsible for upkeep of the wanderers' rails.\n\n[Source: World Anvil map](https://www.worldanvil.com/w/de-drakengardt-thatoneguydan/map/c038ed2f-7342-4f4b-a876-027c3d648ff1)\n",
+        "markdown": "\nA decently large port town. Home to Voyager Rail Co., the organization responsible for upkeep of the wanderers' rails.\n",
         "pageId": "suffield-harbor",
         "segmentIndex": 0
       },
@@ -4683,7 +4683,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "\nA decently large port town. Home to Voyager Rail Co., the organization responsible for upkeep of the wanderers' rails.\n\n[Source: World Anvil map](https://www.worldanvil.com/w/de-drakengardt-thatoneguydan/map/c038ed2f-7342-4f4b-a876-027c3d648ff1)\n",
+          "markdown": "\nA decently large port town. Home to Voyager Rail Co., the organization responsible for upkeep of the wanderers' rails.\n",
           "playerIds": []
         }
       ],
@@ -4696,7 +4696,7 @@
         }
       ],
       "title": "Suffield Harbor",
-      "updatedAt": "2026-11-21T21:42:20.552Z"
+      "updatedAt": "2026-11-30T14:39:50.925Z"
     },
     {
       "categories": [
