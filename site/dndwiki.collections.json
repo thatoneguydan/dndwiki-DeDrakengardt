@@ -29,11 +29,6 @@
           "id": "regions",
           "label": "Regions",
           "tag": "Region"
-        },
-        {
-          "id": "locales",
-          "label": "Locales",
-          "tag": "Location"
         }
       ]
     },
