@@ -5145,6 +5145,18 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "God"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "GodOfChaos"
         }
       ],
       "title": "Belbe - The Son of Madness",
@@ -5263,6 +5275,18 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "God"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "GodOfChaos"
         }
       ],
       "title": "Entross",
@@ -5356,6 +5380,12 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "Gardener"
         }
       ],
       "title": "GrondBrow",
@@ -5499,6 +5529,18 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "God"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "GodOfOrder"
         }
       ],
       "title": "Pholtus",
@@ -5592,6 +5634,12 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "Gardener"
         }
       ],
       "title": "Saint Cogito",
@@ -5704,6 +5752,18 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "God"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "GodOfOrder"
         }
       ],
       "title": "Ula",
@@ -5797,6 +5857,12 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "Gardener"
         }
       ],
       "title": "Olander Sunpearl",
@@ -6028,6 +6094,12 @@
       ],
       "tags": [
         {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "Gardener"
+        },
+        {
           "backgroundColor": "lch(79.164 54.184 79.457)",
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(26.164 74.184 79.457)",
@@ -6057,6 +6129,18 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "god"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "GodofChaos"
         }
       ],
       "title": "Crimson the Depraved",
@@ -6561,6 +6645,18 @@
           "borderColor": "rgb(230, 230, 230)",
           "color": "lch(100 27.09 125.61)",
           "name": "NPC"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "God"
+        },
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "GodOfOrder"
         }
       ],
       "title": "Raddraim",
@@ -6737,6 +6833,12 @@
         }
       ],
       "tags": [
+        {
+          "backgroundColor": "lch(73.967 27.503 126.29)",
+          "borderColor": "rgb(230, 230, 230)",
+          "color": "lch(13.967 47.503 126.29)",
+          "name": "Gardener"
+        },
         {
           "backgroundColor": "lch(79.164 54.184 79.457)",
           "borderColor": "rgb(230, 230, 230)",
