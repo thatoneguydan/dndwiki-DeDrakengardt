@@ -15,6 +15,21 @@
           "tag": "NPC"
         },
         {
+          "id": "god",
+          "label": "Gods",
+          "tag": "God"
+        },
+        {
+          "id": "overseer",
+          "label": "Overseers",
+          "tag": "Overseer"
+        },
+        {
+          "id": "gardener",
+          "label": "Gardeners",
+          "tag": "Gardener"
+        },
+        {
           "id": "factions",
           "label": "Factions",
           "tag": "Faction"
@@ -50,11 +65,6 @@
           "id": "relics",
           "label": "Relics",
           "tag": "Relic"
-        },
-        {
-          "id": "prime-relics",
-          "label": "Prime Relics",
-          "tag": "PrimeRelic"
         }
       ]
     },
@@ -79,7 +89,7 @@
         },
         {
           "id": "fuel",
-          "label": "Fuels",
+          "label": "Fuel Sources",
           "tag": "Fuel"
         }
       ]
