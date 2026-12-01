@@ -71,6 +71,16 @@
           "id": "feats",
           "label": "Feats",
           "tag": "Feat"
+        },
+        {
+          "id": "drug",
+          "label": "Drugs",
+          "tag": "Drug"
+        },
+        {
+          "id": "fuel",
+          "label": "Fuels",
+          "tag": "Fuel"
         }
       ]
     },
