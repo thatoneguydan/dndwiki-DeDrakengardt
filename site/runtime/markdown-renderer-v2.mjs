@@ -10,7 +10,7 @@ import { PAGE_SLUG_PATTERN } from './page-route.mjs';
 
 const DD5E_ROOT_RE = /^\s*<div class="dd5e-sheet">\s*$/;
 const MAPSMITH_MARKER_RE = new RegExp(String.raw`^\s*<!-- dndwiki:mapsmith (${PAGE_SLUG_PATTERN}) -->\s*$`);
-const NOTE_EMBED_MARKER = new RegExp(String.raw`<!-- dndwiki:note-embed (${PAGE_SLUG_PATTERN}) ([^\s<>]*) ([^\s<>]*) -->`, 'g');
+const NOTE_EMBED_MARKER = new RegExp(String.raw`<!-- dndwiki:note-embed (${PAGE_SLUG_PATTERN}) ([^\s<>]*) ([^\s<>]*)( open)?(?: (s[1-9][0-9]*))? -->`, 'g');
 
 function fenceMarker(line) {
   const match = /^ {0,3}(`{3,}|~{3,})/.exec(String(line ?? ''));
@@ -168,7 +168,7 @@ function preprocessAuthoredHtml(markdown, renderNoteEmbed) {
     for (const marker of line.matchAll(NOTE_EMBED_MARKER)) {
       remainder += line.slice(cursor, marker.index);
       cursor = marker.index + marker[0].length;
-      const html = renderNoteEmbed?.(marker[1], marker[2], marker[3]);
+      const html = renderNoteEmbed?.(marker[1], marker[2], marker[3], { open: marker[4] !== undefined, scopeId: marker[5] });
       if (!html) continue;
       if (remainder.trim()) output.push(replaceInlineHtml(remainder, replacements));
       const token = placeholder('BLOCK', replacements.length);

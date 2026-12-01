@@ -91,7 +91,12 @@ function validatePage(page) {
       if (segment.kind === 'keyed' && playerIds.length === 0) {
         throw new PageVisibilityError(`Page '${page.pageId}' keyed segment ${index} requires an audience.`);
       }
-      return { kind: segment.kind, playerIds, markdown: segment.markdown };
+      const { embedScopeIds } = segment;
+      if (embedScopeIds !== undefined &&
+        (!Array.isArray(embedScopeIds) || !embedScopeIds.every((id) => typeof id === 'string' && /^s[1-9][0-9]*$/.test(id)))) {
+        throw new PageVisibilityError(`Page '${page.pageId}' segment ${index} has invalid embed scopes.`);
+      }
+      return { kind: segment.kind, playerIds, markdown: segment.markdown, embedScopeIds };
     }),
   };
 }
@@ -104,7 +109,7 @@ export function visiblePageSegments(page, perspective) {
   return validatedPage.segments
     .filter((segment) => segment.kind === 'public'
       || (viewer.kind === 'player' && segment.playerIds.some((playerId) => allowed.has(playerId))))
-    .map((segment) => ({ kind: segment.kind, markdown: segment.markdown }));
+    .map(({ kind, markdown, embedScopeIds }) => ({ kind, markdown, ...(embedScopeIds === undefined ? {} : { embedScopeIds }) }));
 }
 
 export function buildPageView(page, perspective) {
