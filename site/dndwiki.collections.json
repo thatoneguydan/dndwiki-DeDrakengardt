@@ -63,14 +63,14 @@
       "label": "Mechanics",
       "subcollections": [
         {
-          "id": "feats",
-          "label": "Feats",
-          "tag": "Feat"
-        },
-        {
           "id": "homebrew-rules",
           "label": "Homebrew Rules",
           "tag": "Homebrew"
+        },
+        {
+          "id": "feats",
+          "label": "Feats",
+          "tag": "Feat"
         }
       ]
     },
