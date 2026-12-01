@@ -2609,7 +2609,7 @@
         }
       ],
       "title": "Forgecreed",
-      "updatedAt": "2026-12-01T21:50:19.210Z"
+      "updatedAt": "2026-12-01T22:44:13.367Z"
     },
     {
       "createdAt": "2026-05-22T23:07:37.863Z",
@@ -2704,7 +2704,7 @@
         }
       ],
       "title": "The Nameless",
-      "updatedAt": "2026-12-01T21:50:27.190Z"
+      "updatedAt": "2026-12-01T22:44:13.342Z"
     },
     {
       "categories": [
@@ -2735,7 +2735,7 @@
         }
       ],
       "title": "Blaze Headquarters",
-      "updatedAt": "2026-12-01T21:50:18.390Z"
+      "updatedAt": "2026-12-01T22:44:13.298Z"
     },
     {
       "createdAt": "2026-06-02T19:53:18.111Z",
@@ -4378,7 +4378,7 @@
         }
       ],
       "title": "Eternis",
-      "updatedAt": "2026-12-01T21:50:16.226Z"
+      "updatedAt": "2026-12-01T22:44:13.264Z"
     },
     {
       "categories": [
@@ -4409,7 +4409,7 @@
         }
       ],
       "title": "Ex Hoc Mundo Academy of Arcane Learning",
-      "updatedAt": "2026-12-01T21:50:25.870Z"
+      "updatedAt": "2026-12-01T22:44:13.239Z"
     },
     {
       "categories": [
@@ -4590,7 +4590,7 @@
         }
       ],
       "title": "Shroudgully",
-      "updatedAt": "2026-12-01T21:50:16.446Z"
+      "updatedAt": "2026-12-01T22:44:13.155Z"
     },
     {
       "categories": [
@@ -4683,7 +4683,7 @@
         }
       ],
       "title": "The Chamber of Tomorrows",
-      "updatedAt": "2026-12-01T21:50:17.514Z"
+      "updatedAt": "2026-12-01T22:44:13.141Z"
     },
     {
       "categories": [
@@ -4745,7 +4745,7 @@
         }
       ],
       "title": "The Megadome",
-      "updatedAt": "2026-12-01T21:50:20.954Z"
+      "updatedAt": "2026-12-01T22:44:13.111Z"
     },
     {
       "categories": [
@@ -4807,7 +4807,7 @@
         }
       ],
       "title": "The Sunken City - Pelotharna",
-      "updatedAt": "2026-12-01T21:50:22.250Z"
+      "updatedAt": "2026-12-01T22:44:13.079Z"
     },
     {
       "categories": [
@@ -4838,7 +4838,7 @@
         }
       ],
       "title": "Vulk Ildstad",
-      "updatedAt": "2026-12-01T21:50:18.498Z"
+      "updatedAt": "2026-12-01T22:44:13.056Z"
     },
     {
       "categories": [
@@ -4881,9 +4881,9 @@
           "tag": "Item"
         },
         {
-          "backgroundColor": "lch(79.164 54.184 79.457)",
+          "backgroundColor": "lch(83.726 36.66 81.615)",
           "borderColor": "rgb(230, 230, 230)",
-          "color": "lch(26.164 74.184 79.457)",
+          "color": "lch(33.726 56.66 81.615)",
           "label": "Prime Relics",
           "tag": "PrimeRelic"
         }
@@ -4906,14 +4906,14 @@
           "name": "Item"
         },
         {
-          "backgroundColor": "lch(79.164 54.184 79.457)",
+          "backgroundColor": "lch(83.726 36.66 81.615)",
           "borderColor": "rgb(230, 230, 230)",
-          "color": "lch(26.164 74.184 79.457)",
+          "color": "lch(33.726 56.66 81.615)",
           "name": "PrimeRelic"
         }
       ],
       "title": "Gearlock Stompers",
-      "updatedAt": "2026-10-03T02:39:30.933Z"
+      "updatedAt": "2026-12-01T22:44:15.800Z"
     },
     {
       "createdAt": "2026-05-14T22:53:34.419Z",
@@ -4927,7 +4927,7 @@
         }
       ],
       "title": "Maktilline",
-      "updatedAt": "2026-10-03T02:39:31.009Z"
+      "updatedAt": "2026-12-01T22:44:15.795Z"
     },
     {
       "createdAt": "2026-06-02T23:06:17.830Z",
@@ -4997,7 +4997,7 @@
         }
       ],
       "title": "The Transposer",
-      "updatedAt": "2026-12-01T21:50:21.894Z"
+      "updatedAt": "2026-12-01T22:44:12.970Z"
     },
     {
       "createdAt": "2026-06-02T20:41:45.303Z",
@@ -5036,7 +5036,7 @@
         }
       ],
       "title": "Miracle Tech",
-      "updatedAt": "2026-12-01T21:50:17.626Z"
+      "updatedAt": "2026-12-01T22:44:12.964Z"
     },
     {
       "createdAt": "2026-05-19T21:25:25.647Z",
@@ -5075,7 +5075,7 @@
         }
       ],
       "title": "Castiel Ralora",
-      "updatedAt": "2026-12-01T21:50:24.222Z"
+      "updatedAt": "2026-12-01T22:44:12.940Z"
     },
     {
       "categories": [
@@ -5106,7 +5106,7 @@
         }
       ],
       "title": "Councilwoman Veldrin Illiir",
-      "updatedAt": "2026-12-01T21:50:18.606Z"
+      "updatedAt": "2026-12-01T22:44:12.916Z"
     },
     {
       "categories": [
@@ -5131,7 +5131,7 @@
         }
       ],
       "title": "Dworn Shieldside",
-      "updatedAt": "2026-12-01T21:50:15.918Z"
+      "updatedAt": "2026-12-01T22:44:12.894Z"
     },
     {
       "categories": [
@@ -5193,7 +5193,7 @@
         }
       ],
       "title": "Exander Efthalia",
-      "updatedAt": "2026-12-01T21:50:22.638Z"
+      "updatedAt": "2026-12-01T22:44:12.846Z"
     },
     {
       "categories": [
@@ -5224,7 +5224,7 @@
         }
       ],
       "title": "Flynn Proudglide",
-      "updatedAt": "2026-12-01T21:50:23.426Z"
+      "updatedAt": "2026-12-01T22:44:12.869Z"
     },
     {
       "categories": [
@@ -5255,7 +5255,7 @@
         }
       ],
       "title": "GrondBrow",
-      "updatedAt": "2026-12-01T21:50:17.314Z"
+      "updatedAt": "2026-12-01T22:44:12.823Z"
     },
     {
       "categories": [
@@ -5286,7 +5286,7 @@
         }
       ],
       "title": "Hargrim Krakensbain",
-      "updatedAt": "2026-12-01T19:03:21.178Z"
+      "updatedAt": "2026-12-01T22:44:12.785Z"
     },
     {
       "categories": [
@@ -5317,7 +5317,7 @@
         }
       ],
       "title": "Leon Illiir",
-      "updatedAt": "2026-12-01T21:50:23.306Z"
+      "updatedAt": "2026-12-01T22:44:12.762Z"
     },
     {
       "categories": [
@@ -5373,7 +5373,7 @@
         }
       ],
       "title": "Mirian Faremeadow",
-      "updatedAt": "2026-12-01T21:50:15.714Z"
+      "updatedAt": "2026-12-01T22:44:12.737Z"
     },
     {
       "categories": [
@@ -5429,7 +5429,7 @@
         }
       ],
       "title": "Quinton Morgan",
-      "updatedAt": "2026-12-01T21:50:17.410Z"
+      "updatedAt": "2026-12-01T22:44:12.693Z"
     },
     {
       "categories": [
@@ -5491,7 +5491,7 @@
         }
       ],
       "title": "Saint Cogito",
-      "updatedAt": "2026-12-01T21:50:19.322Z"
+      "updatedAt": "2026-12-01T22:44:12.670Z"
     },
     {
       "categories": [
@@ -5547,7 +5547,7 @@
         }
       ],
       "title": "Solia Flintrest",
-      "updatedAt": "2026-12-01T21:50:16.014Z"
+      "updatedAt": "2026-12-01T22:44:12.624Z"
     },
     {
       "categories": [
@@ -5578,7 +5578,7 @@
         }
       ],
       "title": "The Gate Guardian",
-      "updatedAt": "2026-12-01T21:50:19.106Z"
+      "updatedAt": "2026-12-01T22:44:12.600Z"
     },
     {
       "categories": [
@@ -5634,7 +5634,7 @@
         }
       ],
       "title": "Umtor Presven",
-      "updatedAt": "2026-12-01T21:50:20.026Z"
+      "updatedAt": "2026-12-01T22:44:12.594Z"
     },
     {
       "categories": [
@@ -5665,7 +5665,7 @@
         }
       ],
       "title": "Zennea Ritsuka",
-      "updatedAt": "2026-12-01T21:00:28.006Z"
+      "updatedAt": "2026-12-01T22:44:12.537Z"
     },
     {
       "createdAt": "2026-08-29T20:24:43.149Z",
@@ -5710,7 +5710,7 @@
         }
       ],
       "title": "Spellbook Jailbreak",
-      "updatedAt": "2026-12-01T21:50:21.666Z"
+      "updatedAt": "2026-12-01T22:44:12.514Z"
     },
     {
       "categories": [
@@ -5782,9 +5782,9 @@
     {
       "categories": [
         {
-          "backgroundColor": "lch(79.164 54.184 79.457)",
+          "backgroundColor": "lch(83.726 36.66 81.615)",
           "borderColor": "rgb(230, 230, 230)",
-          "color": "lch(26.164 74.184 79.457)",
+          "color": "lch(33.726 56.66 81.615)",
           "label": "Feats",
           "tag": "Feat"
         }
@@ -5801,14 +5801,14 @@
       ],
       "tags": [
         {
-          "backgroundColor": "lch(79.164 54.184 79.457)",
+          "backgroundColor": "lch(83.726 36.66 81.615)",
           "borderColor": "rgb(230, 230, 230)",
-          "color": "lch(26.164 74.184 79.457)",
+          "color": "lch(33.726 56.66 81.615)",
           "name": "Feat"
         }
       ],
       "title": "Slipstream Escape",
-      "updatedAt": "2026-12-01T21:50:23.562Z"
+      "updatedAt": "2026-12-01T22:44:20.448Z"
     },
     {
       "categories": [
@@ -5870,7 +5870,7 @@
         }
       ],
       "title": "Ardent",
-      "updatedAt": "2026-12-01T21:50:21.290Z"
+      "updatedAt": "2026-12-01T22:44:12.462Z"
     },
     {
       "categories": [
@@ -5901,7 +5901,7 @@
         }
       ],
       "title": "Chronogual Orb",
-      "updatedAt": "2026-12-01T21:50:20.146Z"
+      "updatedAt": "2026-12-01T22:44:12.440Z"
     },
     {
       "categories": [
@@ -5940,7 +5940,7 @@
         }
       ],
       "title": "Crude Maktilline",
-      "updatedAt": "2026-10-06T15:04:59.443Z"
+      "updatedAt": "2026-12-01T22:44:15.646Z"
     },
     {
       "categories": [
@@ -5971,7 +5971,7 @@
         }
       ],
       "title": "Elias Brock",
-      "updatedAt": "2026-12-01T21:50:21.398Z"
+      "updatedAt": "2026-12-01T22:44:12.391Z"
     },
     {
       "createdAt": "2026-05-19T14:25:20.771Z",
@@ -5985,7 +5985,7 @@
         }
       ],
       "title": "Emberline",
-      "updatedAt": "2026-10-06T15:04:59.412Z"
+      "updatedAt": "2026-12-01T22:44:15.565Z"
     },
     {
       "categories": [
@@ -6016,7 +6016,7 @@
         }
       ],
       "title": "Eva Salazar",
-      "updatedAt": "2026-12-01T21:50:21.070Z"
+      "updatedAt": "2026-12-01T22:44:12.362Z"
     },
     {
       "categories": [
@@ -6047,7 +6047,7 @@
         }
       ],
       "title": "Fara Carrigan",
-      "updatedAt": "2026-12-01T21:50:22.002Z"
+      "updatedAt": "2026-12-01T22:44:12.339Z"
     },
     {
       "categories": [
@@ -6072,7 +6072,7 @@
         }
       ],
       "title": "Fid Sundew",
-      "updatedAt": "2026-12-01T21:50:16.110Z"
+      "updatedAt": "2026-12-01T22:44:12.314Z"
     },
     {
       "createdAt": "2026-05-19T14:29:29.019Z",
@@ -6086,7 +6086,7 @@
         }
       ],
       "title": "Flash",
-      "updatedAt": "2026-10-06T15:04:59.329Z"
+      "updatedAt": "2026-12-01T22:44:15.504Z"
     },
     {
       "createdAt": "2026-05-19T15:01:22.919Z",
@@ -6100,7 +6100,7 @@
         }
       ],
       "title": "Gleam",
-      "updatedAt": "2026-10-06T15:04:59.312Z"
+      "updatedAt": "2026-12-01T22:44:15.541Z"
     },
     {
       "categories": [
@@ -6162,7 +6162,7 @@
         }
       ],
       "title": "Maeve Efthalia",
-      "updatedAt": "2026-12-01T21:50:21.782Z"
+      "updatedAt": "2026-12-01T22:44:12.240Z"
     },
     {
       "categories": [
@@ -6193,7 +6193,7 @@
         }
       ],
       "title": "Mattias Shaw",
-      "updatedAt": "2026-12-01T21:50:18.986Z"
+      "updatedAt": "2026-12-01T22:44:12.204Z"
     },
     {
       "categories": [
@@ -6351,7 +6351,7 @@
         }
       ],
       "title": "Raid Team 6 - Vulkian Ruins",
-      "updatedAt": "2026-12-01T21:50:25.070Z"
+      "updatedAt": "2026-12-01T22:44:12.195Z"
     },
     {
       "categories": [
@@ -6382,7 +6382,7 @@
         }
       ],
       "title": "Sela Morelli",
-      "updatedAt": "2026-12-01T21:50:18.710Z"
+      "updatedAt": "2026-12-01T22:44:12.126Z"
     },
     {
       "categories": [
@@ -6413,7 +6413,7 @@
         }
       ],
       "title": "Seth 'Skitters' Jehkal",
-      "updatedAt": "2026-12-01T21:50:21.174Z"
+      "updatedAt": "2026-12-01T22:44:12.102Z"
     },
     {
       "categories": [
@@ -6488,7 +6488,7 @@
         }
       ],
       "title": "The Artifact from Saint Cogito",
-      "updatedAt": "2026-12-01T21:50:21.550Z"
+      "updatedAt": "2026-12-01T22:44:12.078Z"
     },
     {
       "categories": [
@@ -6563,7 +6563,7 @@
         }
       ],
       "title": "Vira Lash",
-      "updatedAt": "2026-12-01T21:50:18.886Z"
+      "updatedAt": "2026-12-01T22:44:12.032Z"
     },
     {
       "categories": [
