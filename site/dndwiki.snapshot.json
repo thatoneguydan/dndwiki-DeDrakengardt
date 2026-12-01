@@ -5860,9 +5860,9 @@
     {
       "categories": [
         {
-          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "lch(79.164 54.184 79.457)",
           "borderColor": "rgb(230, 230, 230)",
-          "color": "rgb(117, 117, 117)",
+          "color": "lch(26.164 74.184 79.457)",
           "label": "Feats",
           "tag": "Feat"
         }
@@ -5879,9 +5879,9 @@
       ],
       "tags": [
         {
-          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundColor": "lch(79.164 54.184 79.457)",
           "borderColor": "rgb(230, 230, 230)",
-          "color": "rgb(117, 117, 117)",
+          "color": "lch(26.164 74.184 79.457)",
           "name": "Feat"
         }
       ],
