@@ -15,21 +15,6 @@
           "tag": "NPC"
         },
         {
-          "id": "god",
-          "label": "Gods",
-          "tag": "God"
-        },
-        {
-          "id": "overseer",
-          "label": "Overseers",
-          "tag": "Overseer"
-        },
-        {
-          "id": "gardener",
-          "label": "Gardeners",
-          "tag": "Gardener"
-        },
-        {
           "id": "factions",
           "label": "Factions",
           "tag": "Faction"
@@ -48,7 +33,7 @@
         {
           "id": "locales",
           "label": "Locales",
-          "tag": "Locale"
+          "tag": "Location"
         }
       ]
     },
@@ -65,6 +50,11 @@
           "id": "relics",
           "label": "Relics",
           "tag": "Relic"
+        },
+        {
+          "id": "prime-relics",
+          "label": "Prime Relics",
+          "tag": "PrimeRelic"
         }
       ]
     },
@@ -73,24 +63,14 @@
       "label": "Mechanics",
       "subcollections": [
         {
-          "id": "homebrew-rules",
-          "label": "Homebrew Rules",
-          "tag": "Homebrew"
-        },
-        {
           "id": "feats",
           "label": "Feats",
           "tag": "Feat"
         },
         {
-          "id": "drug",
-          "label": "Drugs",
-          "tag": "Drug"
-        },
-        {
-          "id": "fuel",
-          "label": "Fuel Sources",
-          "tag": "Fuel"
+          "id": "homebrew-rules",
+          "label": "Homebrew Rules",
+          "tag": "Homebrew"
         }
       ]
     },
