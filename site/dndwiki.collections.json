@@ -79,6 +79,11 @@
       "label": "Lore",
       "subcollections": [
         {
+          "id": "history",
+          "label": "History",
+          "tag": "History"
+        },
+        {
           "id": "rumors-and-stories",
           "label": "Rumors & Stories",
           "tag": "Story"
