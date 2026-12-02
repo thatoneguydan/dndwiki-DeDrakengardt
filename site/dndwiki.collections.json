@@ -26,6 +26,11 @@
       "label": "Places",
       "subcollections": [
         {
+          "id": "maps",
+          "label": "Maps",
+          "tag": "Map"
+        },
+        {
           "id": "regions",
           "label": "Regions",
           "tag": "Region"
