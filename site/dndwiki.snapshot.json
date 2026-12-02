@@ -1739,7 +1739,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "A secret society shrouded in rumor. Many believe they are nothing more than a conspiracy. Others believe them to be pulling invisible strings \n\n",
+        "markdown": "A secret society shrouded in rumor. Many believe they are nothing more than a conspiracy. Others believe them to be puppeteers, pulling invisible strings in the shadows.\n\n",
         "pageId": "the-nameless",
         "segmentIndex": 0
       },
@@ -2541,7 +2541,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "A secret society shrouded in rumor. Many believe they are nothing more than a conspiracy. Others believe them to be pulling invisible strings \n\n",
+          "markdown": "A secret society shrouded in rumor. Many believe they are nothing more than a conspiracy. Others believe them to be puppeteers, pulling invisible strings in the shadows.\n\n",
           "playerIds": []
         },
         {
@@ -2559,7 +2559,7 @@
         }
       ],
       "title": "The Nameless",
-      "updatedAt": "2026-12-02T14:32:02.648Z"
+      "updatedAt": "2026-12-02T14:33:02.137Z"
     },
     {
       "categories": [
