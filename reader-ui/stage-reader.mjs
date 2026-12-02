@@ -27,6 +27,22 @@ async function verifyFingerprint(file, expected, message) {
   assert.equal(fingerprint(await readText(file)), expected, message);
 }
 
+async function verifyPublisherEntrypoints() {
+  const approved = [release.publisher, ...(release.previousPublisher ? [release.previousPublisher] : [])];
+  for (const publisher of approved) {
+    assert.ok(isRecord(publisher), 'Reader release is missing publisher entry fingerprints');
+    for (const path of entryPaths) {
+      assert.match(publisher[path], sha256, `Invalid publisher fingerprint for ${path}`);
+      assert.ok(release.files[path], `Missing reader release entry ${path}`);
+    }
+  }
+  // Match the entrypoints as a set so a staged rollout can accept the
+  // preceding publisher without permitting mixed or unknown assets.
+  const installed = await Promise.all(entryPaths.map(async (path) => fingerprint(await readText(join(site, path)))));
+  assert.ok(approved.some((publisher) => entryPaths.every((path, index) => publisher[path] === installed[index])),
+    'Publisher entrypoints changed. Verify compatibility before deploying this reader.');
+}
+
 function isAnonymous(audience) {
   return audience?.public === true && Array.isArray(audience.playerIds) && audience.playerIds.length === 0;
 }
@@ -100,11 +116,7 @@ const snapshot = JSON.parse(snapshotBytes);
 assert.equal(snapshot.campaign?.id, 'de-drakengardt', 'Unexpected campaign');
 assert.equal(snapshot.schemaVersion, release.snapshotSchema, 'Publisher snapshot schema changed');
 assert.ok(Array.isArray(snapshot.pages), 'Publisher snapshot is missing its pages');
-for (const path of entryPaths) {
-  await verifyFingerprint(join(site, path), release.publisher[path],
-    `Publisher ${path} changed. Verify compatibility before deploying this reader.`);
-  assert.ok(release.files[path], `Missing reader release entry ${path}`);
-}
+await verifyPublisherEntrypoints();
 await verifyProtectedSnapshot(snapshot);
 const files = await Promise.all(Object.entries(release.files).map(async ([path, expected]) => {
   assert.ok(entryPaths.includes(path) || /^runtime\/[a-z0-9-]+\.(?:css|mjs|json|txt)$/i.test(path),

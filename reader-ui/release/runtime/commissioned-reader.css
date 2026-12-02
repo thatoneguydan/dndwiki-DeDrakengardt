@@ -35,22 +35,24 @@ html,body { background:var(--reader-page-paper); }
 .reader-note-section-label { display:inline-flex; align-items:center; gap:8px; min-width:0; text-align:center; overflow-wrap:anywhere; }
 .reader-note-section-label .reader-player-art { width:18px; height:18px; font-size:17px; }
 .dndwiki-page .reader-note-section .reader-note-section-label img { height:100%; border-radius:0; }
-.reader-note-section-body { display:flow-root; padding-block:1em; }
-.reader-note-section-body > :first-child { margin-block-start:0; }
-.reader-note-section-body > :last-child { margin-block-end:0; }
+.reader-note-section-body { display:flow-root; }
+.reader-note-keyed > .reader-note-section-body { padding-block:1em; }
+.reader-note-keyed > .reader-note-section-body > :first-child { margin-block-start:0; }
+.reader-note-keyed > .reader-note-section-body > :last-child { margin-block-end:0; }
 .dndwiki-page .reader-note-embed-unavailable { color:var(--reader-muted); }
+.dndwiki-page .dndwiki-note-embed { margin-block:0; }
 .dndwiki-page .dndwiki-note-embed:is(:not([open]), :has(+ .dndwiki-note-embed)) { border-block-end:0; }
-.dndwiki-page .dndwiki-note-embed > summary { display:flex; align-items:center; min-height:2.5rem; list-style:none; cursor:pointer; }
+.dndwiki-page .dndwiki-note-embed > summary { display:block; list-style:none; cursor:pointer; }
 .dndwiki-page .dndwiki-note-embed > summary::-webkit-details-marker { display:none; }
 .dndwiki-page .dndwiki-note-embed > summary:focus-visible { outline:2px solid var(--interactive-accent); outline-offset:2px; }
-:is(.reader-shell,.dndwiki-note-preview) .dndwiki-page .dndwiki-note-embed > summary > .reader-note-embed-heading { display:flex; align-items:center; gap:1ch; width:100%; min-width:0; margin:0; }
-.dndwiki-page .reader-note-embed-heading:is(span) { color:var(--reader-ink); font-family:var(--reader-font-serif); font-size:1.25em; line-height:1.3; }
+:is(.reader-shell,.dndwiki-note-preview) .dndwiki-page .dndwiki-note-embed > summary > .reader-note-embed-heading { display:flex; align-items:center; gap:1ch; width:100%; min-width:0; }
+.dndwiki-page > .dndwiki-note-embed:first-child > summary > .reader-note-embed-heading { margin-block-start:0 !important; }
 .dndwiki-page .reader-note-embed-heading::before,.dndwiki-page .reader-note-embed-heading::after { content:''; flex:1 0 clamp(1rem,calc(20% - 3rem),4rem); border-block-start:var(--reader-note-divider); }
 .dndwiki-page .reader-note-embed-title { display:inline-flex; align-items:center; gap:.5ch; min-width:0; }
 .dndwiki-page .reader-note-embed-label { min-width:0; overflow-wrap:anywhere; text-align:center; }
 .dndwiki-page .reader-note-embed-toggle-icon { transition:transform 140ms ease; }
 .dndwiki-page .dndwiki-note-embed[open]:where(:not([data-reader-embed-closing])) > summary .reader-note-embed-toggle-icon { transform:rotate(90deg); }
-.dndwiki-page :is(.reader-note-embed-open,.reader-note-embed-toggle) { display:inline-grid; place-items:center; width:2rem; height:2rem; flex:none; border-radius:50%; touch-action:manipulation; }
+.dndwiki-page :is(.reader-note-embed-open,.reader-note-embed-toggle) { display:inline-grid; place-items:center; width:min(2rem,1lh); height:min(2rem,1lh); flex:none; border-radius:50%; touch-action:manipulation; }
 .dndwiki-page .reader-note-embed-toggle { color:var(--link-color,var(--reader-muted)); }
 .dndwiki-page :is(.reader-note-embed-open,.reader-note-embed-toggle) .reader-icon { width:1rem; height:1rem; }
 .dndwiki-page :is(.reader-note-embed-open,.reader-note-embed-toggle):is(:hover,:focus-visible),

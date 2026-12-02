@@ -1,5 +1,5 @@
 {
-  "source": "283962fa022c45b8778ee5789c8a37b033323c01",
+  "source": "19ee5fca5dc3dc1462ae40c4f8dddd6c0a42f50f",
   "approvedLab": "effbaacba65cfb64542c7f6d22bb5716703f5402",
   "snapshotSchema": 1,
   "tomatoNotificationsEndpoint": "https://dndwiki-tomato-notifications.thatoneguydan.workers.dev/api/tomato",
@@ -9,25 +9,25 @@
   },
   "publisher": {
     "index.html": "801749a5f66f0b4722fdd7540d0fb804e763f42e623013387fea3a8bc60bc3fe",
-    "styles.css": "a6bd00692478954502b4d722ba28c7cd77ca4416138a44586cdf46847291f9ea",
+    "styles.css": "b559a6528a110077c1f2fa99e7a547015b82e3af3a2fbe4f8af5faf700d1a5de",
     "runtime/wiki-shell-entry.mjs": "830552ca49f8e92687b20a1bf1c29dc4fe921260fbddddba00c0540df1a17275"
   },
   "files": {
-    "index.html": "e5103ebabc2d75310439560ef3cb9be855e9b8af4db28d95eb02c4cf8a4ac5bf",
-    "runtime/commissioned-reader.css": "aa64d02423488bc14a296209ca5c0dd40738f281c5b2a95232d61cf434ce2bef",
+    "index.html": "ac9f1772c6989ea77609b601616413370971b72f529db26619cc76739a82fcef",
+    "runtime/commissioned-reader.css": "1cd07e4792b314fa4765b767adeb5ef2449961e42d3db3fb6e29724a014206c5",
     "runtime/map-viewer-BVQ6LGKO.mjs": "6d71a216f28e4439e2c48b78ef1155207d44962afcdafa0596ccc24b9244dce5",
     "runtime/mapsmith-notices.txt": "6a2ffc0d0acb7e17e61ac8d1ab6265df51c8ee3606885146359b3eb4df4b4fbb",
     "runtime/mapsmith-provenance.json": "3ca968c7e37ac68ead7e50ae49afbc382b73bbc01bc6ad731a60193b6a1ecc89",
     "runtime/mapsmith.css": "e5ce0d5233f627163af57542f5d5bfbc157b7ac9728db61b03060fef700f5be2",
     "runtime/reader-access.css": "c9a6c875a540fdd6d1ccc543a9d6ebe007d14e62f8cec3641f139b7ddf15924a",
-    "runtime/reader-chunk-BS43EMMY.mjs": "c57100ae944769a15ce86213bbef74acc5d5dd1fd243f6c522016b146d4a2063",
-    "runtime/reader-chunk-U7RASPEI.mjs": "4a531de86890e8d851a6d606fe9ffce3cfa81f22d02dd1bce169fbeb5200d7fe",
-    "runtime/reader-client-OHO5VVAV.mjs": "06e023e9ed8feeefb5d98a7e858d1bb47ce42d759c528b619205e71ed7f129cf",
+    "runtime/reader-chunk-5WTISP7D.mjs": "9ff2352da76ab599ff67d094af1dd05cbeddbc501a18abba0694508a6f337a98",
+    "runtime/reader-chunk-RFGD2HJT.mjs": "52c61d904e2933212b1c6a72e98fed84687fccfedcf6c22f5e35601e922740aa",
+    "runtime/reader-client-GKMAQCNJ.mjs": "cc848960e18780cec88ecb7fa63d8bcebbf210b0d43267440ac6511e505acaa5",
     "runtime/reader-navigation.css": "ab6b3bcf6eb06cfd8de7e042b535d6b148d6ce405677d7545b2e2fe3222e5aa2",
     "runtime/reader-timeline.css": "15bd47ebdb59c14ff613ce5e7988cb5686b6d441c41ba315dff3e5a4fed451c0",
     "runtime/reader-tomatoes.css": "70218ad0dfc00e140b47c6650a4e7635108a5b6fa6a9252eb8b6fbdf4f2e2ab8",
     "runtime/shelves-gallery.css": "e5fe7b290cca9f3e5fee306e3679780bcd125c98c3b095880d962c215deee402",
-    "runtime/wiki-shell-entry.mjs": "676f459dc72020d28c32251c533e7a44bc96d9e954748038a6515028b73c3db9",
+    "runtime/wiki-shell-entry.mjs": "5872683bd89924ee0e85ee9a73182968d83ec339b652edd27e558626012ed965",
     "styles.css": "3b101a39ceb044a15628ec3de7c5e9c6baa7e4ba9266bce0576a5d767e790499"
   },
   "protectedPublisher": {
@@ -37,5 +37,10 @@
       "runtime/private-asset-format.mjs": "c8378f3c49ee32f84c9ebc11e1708ba3e3a5c1a3bef4f705305b903bf9786948",
       "runtime/private-asset-reader.mjs": "0cfdd659ea6c9b9f154135a606daab50993d2b82fd36ed2d0138689a460c2ffc"
     }
+  },
+  "previousPublisher": {
+    "index.html": "801749a5f66f0b4722fdd7540d0fb804e763f42e623013387fea3a8bc60bc3fe",
+    "styles.css": "a6bd00692478954502b4d722ba28c7cd77ca4416138a44586cdf46847291f9ea",
+    "runtime/wiki-shell-entry.mjs": "830552ca49f8e92687b20a1bf1c29dc4fe921260fbddddba00c0540df1a17275"
   }
 }
