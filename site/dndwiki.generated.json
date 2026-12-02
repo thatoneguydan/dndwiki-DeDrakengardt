@@ -1,5 +1,5 @@
 {
-  "engineVersion": "0.2.16",
+  "engineVersion": "0.2.17",
   "generatedPaths": [
     "site/assets/0dbdd264d7589f3f31909a15.jpeg",
     "site/assets/108ca7a7efad122594f2c34e.svg",
@@ -85,6 +85,7 @@
     "site/runtime/markdown-renderer-v2.mjs",
     "site/runtime/markdown-renderer.mjs",
     "site/runtime/navigation.mjs",
+    "site/runtime/note-embed-heading.mjs",
     "site/runtime/note-embeds.mjs",
     "site/runtime/note-link-previews.mjs",
     "site/runtime/obsidian-html.mjs",

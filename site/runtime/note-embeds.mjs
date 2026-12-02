@@ -1,5 +1,6 @@
 import { escapeHtml, renderMarkdownToHtml } from './markdown-renderer-v2.mjs';
 import { pageForRoute, routeForPage } from './navigation.mjs';
+import { embedHeadingTitle, omitLeadingEmbedHeading } from './note-embed-heading.mjs';
 import { PAGE_ID_RE } from './page-route.mjs';
 import { visiblePageSegments } from './page-visibility.mjs';
 import { guardPrivateAssetMarkup } from './private-asset-reader.mjs';
@@ -43,18 +44,25 @@ function noteSection(markdown, selector) {
   if (start < 0) return null;
   const heading = headings[start];
   const end = headings.slice(start + 1).find((item) => item.level <= heading.level);
-  return lines.slice(heading.index, end?.index).join('\n');
+  return lines.slice(heading.index + 1, end?.index).join('\n');
 }
 
 function visibleNoteSection(snapshot, perspective, pageId, selector, scopeId) {
   const page = pageForRoute(snapshot, perspective, pageId);
   if (page.status !== 'visible') return null;
+  const headingTitle = embedHeadingTitle(selector);
   let body = page.markdown;
   if (scopeId) {
     const source = snapshot.pages.find((candidate) => candidate.pageId === pageId);
-    body = visiblePageSegments(source, perspective).filter(({ embedScopeIds }) => embedScopeIds?.includes(scopeId))
-      .map(({ markdown }) => markdown).join('');
+    const segments = visiblePageSegments(source, perspective).filter(({ embedScopeIds }) => embedScopeIds?.includes(scopeId));
+    body = segments.map(({ markdown }) => markdown).join('');
     if (!body.trim()) return null;
+    if (headingTitle) {
+      body = segments.some(({ embedScopeRootIds }) => embedScopeRootIds !== undefined)
+        ? segments.map(({ markdown, embedScopeRootIds }) =>
+          embedScopeRootIds?.includes(scopeId) ? omitLeadingEmbedHeading(markdown) : markdown).join('')
+        : omitLeadingEmbedHeading(body, headingTitle);
+    }
   }
   let markdown;
   if (!scopeId) {
@@ -66,12 +74,12 @@ function visibleNoteSection(snapshot, perspective, pageId, selector, scopeId) {
   } else {
     markdown = body;
   }
-  return markdown === null ? null : { title: page.title, markdown };
+  return markdown === null ? null : { title: headingTitle || page.title, markdown };
 }
 
 function renderWithEmbeds(snapshot, perspective, markdown, ancestors) {
   return renderMarkdownToHtml(markdown, {
-    renderNoteEmbed(pageId, encodedSelector, encodedAlias, { open, scopeId }) {
+    renderNoteEmbed(pageId, encodedSelector, encodedAlias, { open, scopeId, headingLevel }) {
       let selector, alias;
       try {
         selector = decodeURIComponent(encodedSelector);
@@ -84,13 +92,16 @@ function renderWithEmbeds(snapshot, perspective, markdown, ancestors) {
       const title = escapeHtml(alias || target.title || 'Embedded note');
       const route = routeForPage(pageId, selector);
       if (ancestors.has(route)) {
-        return `<p><a href="${route}">${title}</a></p>`;
+        const tag = headingLevel ? `h${headingLevel}` : 'p';
+        return `<${tag}><a href="${route}">${title}</a></${tag}>`;
       }
       const body = open ? renderWithEmbeds(snapshot, perspective, target.markdown, new Set(ancestors).add(route)) : '';
       const icon = tablerIcon('chevron-right');
       const scope = scopeId ? ` data-dndwiki-note-scope="${scopeId}"` : '';
+      const label = `${icon}<span>${title}</span>`;
+      const summary = headingLevel ? `<h${headingLevel} class="dndwiki-note-embed-heading">${label}</h${headingLevel}>` : label;
       return `<details class="dndwiki-note-embed" data-dndwiki-note-embed="${pageId}" data-dndwiki-note-selector="${escapeHtml(selector)}"${scope}${open ? ' open' : ''}>`
-        + `<summary>${icon}<span>${title}</span></summary><div class="dndwiki-note-embed-body">${body}</div></details>`;
+        + `<summary>${summary}</summary><div class="dndwiki-note-embed-body">${body}</div></details>`;
     },
   });
 }
