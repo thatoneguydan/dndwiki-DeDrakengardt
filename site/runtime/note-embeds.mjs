@@ -56,7 +56,16 @@ function visibleNoteSection(snapshot, perspective, pageId, selector, scopeId) {
       .map(({ markdown }) => markdown).join('');
     if (!body.trim()) return null;
   }
-  const markdown = scopeId && !selector.startsWith('^') ? body : noteSection(body, selector);
+  let markdown;
+  if (!scopeId) {
+    markdown = noteSection(body, selector);
+  } else if (selector.startsWith('^')) {
+    const text = body.trimEnd();
+    const start = text.length - selector.length;
+    markdown = start > 0 && text.endsWith(selector) && /\s/.test(text[start - 1]) ? text.slice(0, start).trimEnd() : null;
+  } else {
+    markdown = body;
+  }
   return markdown === null ? null : { title: page.title, markdown };
 }
 
