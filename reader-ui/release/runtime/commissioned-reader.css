@@ -12,7 +12,7 @@ html,body { background:var(--reader-page-paper); }
 #dndwiki-app > .reader-shell > .dndwiki-layout { display:block !important; width:100%; max-width:none; margin:0; padding:var(--reader-page-top-space) clamp(20px,4vw,72px) 80px; }
 /* Non-note sections own their top inset once; the reading-layout inset is
    reserved for articles, not stacked above directory/search padding. */
-#dndwiki-app > .reader-shell:not([data-dndwiki-route-kind="page"]) > .dndwiki-layout { padding-top:0; }
+#dndwiki-app > .reader-shell:is(:not([data-dndwiki-route-kind="page"]),[data-reader-missing-page]) > .dndwiki-layout { padding-top:0; }
 .reader-shell .dndwiki-main { width:100%; max-width:none; min-width:0; }
 #dndwiki-app > .reader-shell > .dndwiki-layout > .dndwiki-main { padding-top:0; }
 #dndwiki-app > .reader-shell :is(.dndwiki-layout,.dndwiki-main),#dndwiki-app > .reader-shell .dndwiki-main > .dndwiki-page { background:var(--reader-page-paper); }
@@ -85,6 +85,8 @@ html,body { background:var(--reader-page-paper); }
 /* Every route has one title owner and the same typography, including a reused
    authored note H1. Body-section headings retain their own hierarchy. */
 #dndwiki-app .dndwiki-shell.reader-shell :is(.reader-directory-heading,.dndwiki-page-header,.dndwiki-search-page > header,.dndwiki-gated,.dndwiki-missing,.dndwiki-empty) > h1 { margin:0; color:var(--reader-ink); font:var(--reader-page-title-weight) var(--reader-page-title-size)/var(--reader-page-title-line-height) var(--reader-font-serif); letter-spacing:var(--reader-page-title-tracking); overflow-wrap:anywhere; }
+.reader-missing-title { display:flex; align-items:center; column-gap:.22em; }
+.reader-missing-title > .reader-missing-ghost { inline-size:1em; block-size:1em; flex:none; }
 .reader-shell .dndwiki-page-tags { --reader-note-chip-inline-padding:.5rem; display:flex; flex-wrap:wrap; margin-top:20px; }
 #dndwiki-app .reader-shell .dndwiki-page-tags { margin-inline-start:calc(-1 * var(--reader-note-chip-inline-padding)); }
 .reader-shell .dndwiki-main > .dndwiki-sidebar { position:static; display:block; margin-top:70px; padding:25px 0 0; border:0; border-block-start:var(--reader-note-divider); background:transparent; }
@@ -111,11 +113,11 @@ html,body { background:var(--reader-page-paper); }
 /* Keep the leading field at the page inset, including when Home opens Results. */
 #dndwiki-app .dndwiki-shell.reader-shell :is(.reader-home-directory > .reader-home-search-controls,[data-reader-leading-search]) { margin-top:0; }
 #dndwiki-app .dndwiki-shell.reader-shell .dndwiki-search-page > header > [data-reader-leading-search] + h1 { margin-top:32px; }
-#dndwiki-app .dndwiki-shell.reader-shell :is(.reader-home-directory,.reader-pages-directory,.reader-category-directory) > .reader-directory-heading { margin-bottom:0; }
-#dndwiki-app .dndwiki-shell.reader-shell :is(.reader-home-directory,.reader-pages-directory,.reader-category-directory) > .reader-home-search-controls { margin-bottom:42px; }
+#dndwiki-app .dndwiki-shell.reader-shell .reader-directory > .reader-directory-heading { margin-bottom:0; }
+#dndwiki-app .dndwiki-shell.reader-shell .reader-directory > .reader-home-search-controls { margin-bottom:42px; }
 #dndwiki-app .dndwiki-shell.reader-shell .dndwiki-search-page > header > h1 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-#dndwiki-app .dndwiki-shell.reader-shell :is(.reader-home-directory,.reader-pages-directory,.reader-category-directory) > :is(.reader-directory-heading,.reader-directory-section,.reader-directory-list,.reader-directory-empty) { transition:opacity var(--reader-search-route-duration,140ms) var(--reader-search-route-easing,ease),transform var(--reader-search-route-duration,140ms) var(--reader-search-route-easing,ease); }
-#dndwiki-app .dndwiki-shell.reader-shell[data-reader-home-search-transition="leaving"] :is(.reader-home-directory,.reader-pages-directory,.reader-category-directory) > :is(.reader-directory-heading,.reader-directory-section,.reader-directory-list,.reader-directory-empty) { opacity:0; transform:translateY(-8px); pointer-events:none; }
+#dndwiki-app .dndwiki-shell.reader-shell .reader-directory > :is(.reader-directory-heading,.reader-directory-section,.reader-directory-list,.reader-directory-empty) { transition:opacity var(--reader-search-route-duration,140ms) var(--reader-search-route-easing,ease),transform var(--reader-search-route-duration,140ms) var(--reader-search-route-easing,ease); }
+#dndwiki-app .dndwiki-shell.reader-shell[data-reader-home-search-transition="leaving"] .reader-directory > :is(.reader-directory-heading,.reader-directory-section,.reader-directory-list,.reader-directory-empty) { opacity:0; transform:translateY(-8px); pointer-events:none; }
 #dndwiki-app .dndwiki-shell.reader-shell[data-reader-home-search-transition="entering"] .dndwiki-search-page > header > h1,#dndwiki-app .dndwiki-shell.reader-shell[data-reader-home-search-transition="entering"] .dndwiki-search-page > [data-dndwiki-search-page-results] { animation:reader-search-route-enter var(--reader-search-route-duration,140ms) var(--reader-search-route-easing,ease) both; }
 @keyframes reader-search-route-enter { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
 #dndwiki-app .dndwiki-shell.reader-shell .dndwiki-search-page > header { margin-bottom:42px; }
@@ -334,8 +336,8 @@ html,body { background:var(--reader-page-paper); }
 @media(max-width:760px) {
  :root { --reader-right-space:28px; --reader-page-top-space:36px; --reader-page-title-size:clamp(32px,8.8vw,44px); }
  #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search .dndwiki-search-tag-viewport { --reader-tag-control-scale:1.5; }
- #dndwiki-app .dndwiki-shell.reader-shell :is(.reader-home-directory,.reader-pages-directory,.reader-category-directory,.dndwiki-search-page) { padding:var(--reader-page-top-space) 8px calc(44px + var(--reader-bottom-space)); }
- #dndwiki-app .dndwiki-shell.reader-shell :is(.reader-home-directory,.reader-pages-directory,.reader-category-directory) > .reader-home-search-controls { margin-bottom:32px; }
+ #dndwiki-app .dndwiki-shell.reader-shell :is(.reader-directory,.dndwiki-search-page) { padding:var(--reader-page-top-space) 8px calc(44px + var(--reader-bottom-space)); }
+ #dndwiki-app .dndwiki-shell.reader-shell .reader-directory > .reader-home-search-controls { margin-bottom:32px; }
  #dndwiki-app .dndwiki-shell.reader-shell .dndwiki-search-page > header { margin-bottom:32px; }
  #dndwiki-app .dndwiki-shell.reader-shell .dndwiki-search-page-card-header { padding:18px 16px; }
  #dndwiki-app .dndwiki-shell.reader-shell .dndwiki-search-page-results .dndwiki-search-page-card-title { gap:8px; }
