@@ -91,12 +91,17 @@ html:has(#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone]) .dndwiki
   opacity:.55;
 }
 
+.mapsmith[data-dndwiki-mapsmith-viewer-page] :is(
+  .mapsmith-control-backing[data-kind="layers"],.mapsmith-layer-controls > .mapsmith-switch
+) {
+  border-radius:999px;
+}
+
 .mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-layer-controls > .mapsmith-switch {
   --reader-map-switch-width:calc(var(--map-control-size) * 1.55);
   --reader-map-switch-thumb:calc(var(--map-control-size) - 8px);
   width:var(--reader-map-switch-width);
   min-width:var(--reader-map-switch-width);
-  border-radius:999px;
   color:var(--ms-ink);
 }
 

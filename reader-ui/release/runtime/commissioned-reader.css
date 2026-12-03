@@ -205,6 +205,14 @@ html,body { background:var(--reader-page-paper); }
 #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search input[name="query"] { display:block; align-self:center; width:100%; min-width:0; height:44px; min-height:44px; padding:0 14px 0 0!important; border:0; border-radius:0; background:transparent; color:inherit; font:16px/normal -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; outline-offset:-3px; }
 #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search input[name="query"]::placeholder { color:var(--reader-rail-muted,#c3c0bc); opacity:1; }
 #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search input[name="query"]:focus { outline:0; box-shadow:none; }
+/* Chromium applies a forced background even while previewing a history suggestion. */
+@media (forced-colors:none) {
+ #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search input[name="query"]:autofill {
+  box-shadow:inset 0 0 0 var(--reader-search-control-size) var(--reader-search-paper);
+  -webkit-text-fill-color:var(--reader-rail-ink,#fff);
+  caret-color:var(--reader-rail-ink,#fff);
+ }
+}
 #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search-actions { display:flex; align-items:center; gap:6px; min-width:0; }
 #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search-clear-slot { position:relative; flex:0 0 auto; width:0; height:44px; overflow:hidden; opacity:0; pointer-events:none; transition:width 160ms cubic-bezier(.13,.095,.2,.915),opacity 100ms ease; }
 #dndwiki-app :is(.reader-navigation,.reader-search-controls) .dndwiki-search[data-dndwiki-query-present] .dndwiki-search-clear-slot { width:44px; opacity:1; pointer-events:auto; }
