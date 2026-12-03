@@ -2047,7 +2047,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It keeps the sky separated from the surface, upholding the integrity of vertical space (and preventing the collapse of it). A deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
+        "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse.\n\n\nA deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
         "pageId": "the-aeras-crown",
         "segmentIndex": 0
       },
@@ -5161,7 +5161,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It keeps the sky separated from the surface, upholding the integrity of vertical space (and preventing the collapse of it). A deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
+          "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse.\n\n\nA deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
           "playerIds": []
         }
       ],
@@ -5174,7 +5174,7 @@
         }
       ],
       "title": "The Aéras Crown",
-      "updatedAt": "2026-12-03T13:17:27.654Z"
+      "updatedAt": "2026-12-03T13:19:02.735Z"
     },
     {
       "categories": [
