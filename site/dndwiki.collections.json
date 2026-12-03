@@ -92,6 +92,16 @@
           "id": "rumors-and-stories",
           "label": "Rumors & Stories",
           "tag": "Story"
+        },
+        {
+          "id": "missives-fragments",
+          "label": "Missives & Fragments",
+          "tag": "Missive",
+          "tags": [
+            "Missive",
+            "Letter",
+            "Recording"
+          ]
         }
       ]
     }
