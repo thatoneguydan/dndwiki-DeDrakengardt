@@ -2047,7 +2047,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It also acts as a ward against the rot of total entropy.",
+        "markdown": "The Aéras Crown was given to [[]]. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It also acts as a ward against the rot of total entropy.",
         "pageId": "the-aeras-crown",
         "segmentIndex": 0
       },
@@ -5161,7 +5161,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It also acts as a ward against the rot of total entropy.",
+          "markdown": "The Aéras Crown was given to [[]]. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It also acts as a ward against the rot of total entropy.",
           "playerIds": []
         }
       ],
@@ -5174,7 +5174,7 @@
         }
       ],
       "title": "The Aéras Crown",
-      "updatedAt": "2026-12-03T13:19:45.488Z"
+      "updatedAt": "2026-12-03T13:24:48.174Z"
     },
     {
       "categories": [
