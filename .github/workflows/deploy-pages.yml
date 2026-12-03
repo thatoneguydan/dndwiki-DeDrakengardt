@@ -39,6 +39,11 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: refs/heads/main
+      - name: Require a resolved campaign commit
+        if: steps.checkout.outputs.commit == ''
+        run: |
+          echo "::error::Checkout did not report the campaign commit."
+          exit 1
       - name: Stage approved reader interface
         if: steps.checkout.outputs.commit == github.sha
         uses: ./reader-ui
@@ -68,7 +73,7 @@ jobs:
     # A late push or old retry can replace the newest waiting job. Request a
     # run bound to current main instead of deploying content under an old SHA.
     needs: deploy
-    if: needs.deploy.result == 'success' && needs.deploy.outputs.checked-out != github.sha
+    if: needs.deploy.result == 'success' && needs.deploy.outputs.checked-out != '' && needs.deploy.outputs.checked-out != github.sha
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
