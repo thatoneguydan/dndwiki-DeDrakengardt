@@ -1,0 +1,5 @@
+name: Stage the approved De Drakengardt reader
+description: Validate the published snapshot and stage the approved reader for GitHub Pages.
+runs:
+  using: node24
+  main: stage-reader.mjs
