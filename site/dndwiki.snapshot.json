@@ -2065,7 +2065,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "The Anima Rose was given to Ylris - Overseer of Soul as a ward against any widespread perverse magic that would drain life force, or separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
+        "markdown": "The Anima Rose was given to Ylris - Overseer of Soul as a ward against any widespread perverse magic that would drain life force aN separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
         "pageId": "the-anima-rose",
         "segmentIndex": 0
       },
@@ -5232,7 +5232,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "The Anima Rose was given to Ylris - Overseer of Soul as a ward against any widespread perverse magic that would drain life force, or separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
+          "markdown": "The Anima Rose was given to Ylris - Overseer of Soul as a ward against any widespread perverse magic that would drain life force aN separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
           "playerIds": []
         }
       ],
@@ -5245,7 +5245,7 @@
         }
       ],
       "title": "The Anima Rose",
-      "updatedAt": "2026-12-03T13:37:06.994Z"
+      "updatedAt": "2026-12-03T13:41:43.383Z"
     },
     {
       "categories": [
