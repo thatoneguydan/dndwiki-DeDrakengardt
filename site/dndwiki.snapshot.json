@@ -2047,7 +2047,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "The Aéras Crown was given to Timar - Overseer of Sky. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It also acts as a ward against the rot of total entropy.",
+        "markdown": "The Aéras Crown was given to Timar - Overseer of Sky. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It's wearer has the ability to shape the expanse and bend ",
         "pageId": "the-aeras-crown",
         "segmentIndex": 0
       },
@@ -5161,7 +5161,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "The Aéras Crown was given to Timar - Overseer of Sky. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It also acts as a ward against the rot of total entropy.",
+          "markdown": "The Aéras Crown was given to Timar - Overseer of Sky. It separates the sky from the surface, upholding the integrity of vertical space and preventing its collapse. It's wearer has the ability to shape the expanse and bend ",
           "playerIds": []
         }
       ],
@@ -5174,7 +5174,7 @@
         }
       ],
       "title": "The Aéras Crown",
-      "updatedAt": "2026-12-03T13:24:54.165Z"
+      "updatedAt": "2026-12-03T13:26:40.882Z"
     },
     {
       "categories": [
