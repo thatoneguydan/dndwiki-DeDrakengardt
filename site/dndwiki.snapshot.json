@@ -1759,7 +1759,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "Home to Ylris, overseer of Soul. The Crypt of [Raddraim](#/page/raddraim) is nearby.",
+        "markdown": "Home to Ylris - Overseer of Soul, overseer of Soul. The Crypt of [Raddraim](#/page/raddraim) is nearby.",
         "pageId": "ikpo-village",
         "segmentIndex": 0
       },
@@ -2047,7 +2047,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "The Aéras Crown was given to Pabl keeps the sky separated from the surface, upholding the integrity of vertical space (and preventing the collapse of it). A deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
+        "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It keeps the sky separated from the surface, upholding the integrity of vertical space (and preventing the collapse of it). A deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
         "pageId": "the-aeras-crown",
         "segmentIndex": 0
       },
@@ -2056,7 +2056,7 @@
           "playerIds": [],
           "public": true
         },
-        "markdown": "The Anima Rose was given to Ylris as a ward against any widespread perverse magic that would drain life force, or separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
+        "markdown": "The Anima Rose was given to Ylris - Overseer of Soul as a ward against any widespread perverse magic that would drain life force, or separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
         "pageId": "the-anima-rose",
         "segmentIndex": 0
       },
@@ -2623,12 +2623,12 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "Home to Ylris, overseer of Soul. The Crypt of [Raddraim](#/page/raddraim) is nearby.",
+          "markdown": "Home to Ylris - Overseer of Soul, overseer of Soul. The Crypt of [Raddraim](#/page/raddraim) is nearby.",
           "playerIds": []
         }
       ],
       "title": "Ikpo Village",
-      "updatedAt": "2026-12-02T22:07:03.365Z"
+      "updatedAt": "2026-12-03T13:16:13.613Z"
     },
     {
       "categories": [
@@ -5161,7 +5161,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "The Aéras Crown was given to Pabl keeps the sky separated from the surface, upholding the integrity of vertical space (and preventing the collapse of it). A deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
+          "markdown": "The Aéras Crown was given to Pabl - Overseer of Surface. It keeps the sky separated from the surface, upholding the integrity of vertical space (and preventing the collapse of it). A deity which attunes itself to the crown can rearrange the skyscape and its relation with the surface at will.",
           "playerIds": []
         }
       ],
@@ -5174,7 +5174,7 @@
         }
       ],
       "title": "The Aéras Crown",
-      "updatedAt": "2026-12-03T13:14:55.375Z"
+      "updatedAt": "2026-12-03T13:17:27.654Z"
     },
     {
       "categories": [
@@ -5192,7 +5192,7 @@
       "segments": [
         {
           "kind": "public",
-          "markdown": "The Anima Rose was given to Ylris as a ward against any widespread perverse magic that would drain life force, or separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
+          "markdown": "The Anima Rose was given to Ylris - Overseer of Soul as a ward against any widespread perverse magic that would drain life force, or separate souls from bodies. It does not prevent such magic on a smaller scale, and it cannot prevent the loss of soul by physical violence.",
           "playerIds": []
         }
       ],
@@ -5205,7 +5205,7 @@
         }
       ],
       "title": "The Anima Rose",
-      "updatedAt": "2026-12-03T13:13:31.697Z"
+      "updatedAt": "2026-12-03T13:16:13.829Z"
     },
     {
       "categories": [
