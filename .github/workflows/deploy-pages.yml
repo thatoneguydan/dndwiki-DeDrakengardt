@@ -7,6 +7,7 @@ on:
       - 'site/**'
       - 'reader-ui/**'
       - '.github/workflows/deploy-pages.yml'
+      - '.github/actions/wait-for-pages-artifact/**'
   workflow_dispatch:
 
 permissions:
@@ -22,6 +23,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     environment:
       name: pages-production
       url: ${{ steps.deployment.outputs.page_url }}
@@ -37,12 +40,21 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Upload generated dndwiki site
+        id: upload
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: site
+      - name: Wait for uploaded Pages artifact to become visible
+        uses: ./.github/actions/wait-for-pages-artifact
+        with:
+          artifact-id: ${{ steps.upload.outputs.artifact_id }}
+          artifact-name: ${{ env.PAGES_ARTIFACT_NAME }}
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
 
   observe-domain:
     name: Observe custom domain
