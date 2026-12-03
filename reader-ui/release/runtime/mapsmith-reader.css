@@ -1,0 +1,181 @@
+.dndwiki-mapsmith-host { position:relative; display:block; width:100%; min-width:0; margin:1.25rem 0; }
+.dndwiki-mapsmith-host[hidden] { display:none!important; }
+.dndwiki-mapsmith-host[data-dndwiki-mapsmith-state="loading"] > .mapsmith { opacity:0; pointer-events:none; }
+.dndwiki-mapsmith-host[data-dndwiki-mapsmith-state="loading"]:not([data-dndwiki-mapsmith-mode="standalone"]) { aspect-ratio:1; }
+.dndwiki-mapsmith-loading { position:absolute; z-index:30; inset:0; display:grid; place-items:center; border-radius:inherit; background:var(--reader-page-paper,var(--background-primary,#e7e8e9)); color:var(--reader-muted,var(--text-muted,#69717b)); }
+.dndwiki-mapsmith-host > .mapsmith { width:100%; height:auto; min-height:0; aspect-ratio:1/1; }
+.mapsmith .mapsmith-note-content.dndwiki-page { width:auto; max-width:100%; margin:0; }
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-logo { z-index:19; }
+.mapsmith[data-dndwiki-mapsmith-viewer-page] > .mapsmith-action-toast { position:absolute; max-width:calc(100% - 32px); }
+.dndwiki-mapsmith-error { color:var(--text-muted); font-size:.9rem; }
+html:has(#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone]),
+body:has(#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone]) { overflow:hidden!important; }
+html:has(#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone]) .dndwiki-viewport-scrollbar { display:none!important; }
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] { padding-right:var(--reader-right-space,0px)!important; }
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] .dndwiki-layout { display:block!important; width:100%!important; max-width:none!important; margin:0!important; padding:0!important; }
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] .dndwiki-main { width:100%; margin:0!important; padding:0!important; }
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] .dndwiki-main > [data-dndwiki-page] { width:100%!important; max-width:none!important; margin:0!important; padding:0!important; }
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] .dndwiki-main > :not([data-dndwiki-page]),
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] .dndwiki-main > [data-dndwiki-page] > :not([data-dndwiki-mapsmith-primary]),
+#dndwiki-app .dndwiki-shell[data-dndwiki-mapsmith-standalone] .dndwiki-reading-progress { display:none!important; }
+.dndwiki-mapsmith-host[data-dndwiki-mapsmith-mode="standalone"] { position:fixed; z-index:1; top:var(--dndwiki-mapsmith-header-height,0px); bottom:var(--reader-bottom-space,0px); left:var(--dndwiki-mapsmith-pane-left,var(--reader-left-space,0px)); right:var(--reader-right-space,0px); width:auto; height:auto; margin:0!important; }
+.dndwiki-mapsmith-host[data-dndwiki-mapsmith-mode="standalone"] > .mapsmith { height:100%; min-height:0; aspect-ratio:auto; border:0; border-radius:0; }
+
+/* Use the wiki's full-size search controls on the map at every viewport. */
+.mapsmith[data-dndwiki-mapsmith-viewer-page] {
+  --mapsmith-map-control-size:var(--reader-search-control-size);
+  --reader-map-glyph-size:var(--reader-search-control-glyph-size);
+  --reader-map-hover-ring:calc(var(--reader-map-glyph-size) * var(--reader-icon-hover-stroke) / 24);
+  --reader-map-edge:clamp(1px,calc(var(--reader-left-space) * .02),2px);
+  --ms-controls-bg:color-mix(in srgb,var(--ms-paper) 95%,transparent);
+  --ms-controls-edge:var(--ms-edge);
+  --font-interface:var(--reader-font-sans);
+  font-family:var(--reader-font-sans);
+  color-scheme:dark;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-zoom .mapsmith-search-toggle.mapsmith-map-control {
+  --map-search-trigger-size:var(--map-control-size);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-zoom > .mapsmith-map-search {
+  padding:0;
+  border:0;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-zoom > .mapsmith-map-search,
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-zoom > .mapsmith-map-search:has(> .mapsmith-search-toggle:enabled:is(:hover,:active)) {
+  background:transparent;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-control {
+  display:grid;
+  place-items:center;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  color:var(--ms-ink);
+  background:var(--ms-paper);
+  box-shadow:inset 0 0 0 var(--reader-map-edge) var(--ms-edge);
+  transition:box-shadow var(--reader-icon-out-speed) var(--reader-icon-easing),
+    background-color var(--reader-rail-duration) var(--reader-rail-easing);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-control > svg {
+  width:var(--reader-map-glyph-size);
+  height:var(--reader-map-glyph-size);
+  stroke-width:var(--reader-icon-stroke);
+  transition:stroke-width var(--reader-icon-out-speed) var(--reader-icon-easing);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-control:enabled:is(
+  :hover:not([data-reader-touch] *),:focus-visible,:active,[aria-pressed="true"],[aria-expanded="true"]
+) {
+  outline:none;
+  color:var(--ms-ink);
+  background:var(--ms-sage);
+  box-shadow:inset 0 0 0 var(--reader-map-hover-ring) var(--ms-ink);
+  transition-duration:var(--reader-icon-in-speed);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-control:enabled:is(
+  :hover:not([data-reader-touch] *),:focus-visible,:active,[aria-pressed="true"],[aria-expanded="true"]
+) > svg {
+  stroke-width:var(--reader-icon-hover-stroke);
+  transition-duration:var(--reader-icon-in-speed);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-control:disabled {
+  color:var(--ms-muted);
+  background:var(--ms-paper);
+  opacity:.55;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-layer-controls > .mapsmith-switch {
+  --reader-map-switch-width:calc(var(--map-control-size) * 1.55);
+  --reader-map-switch-thumb:calc(var(--map-control-size) - 8px);
+  width:var(--reader-map-switch-width);
+  min-width:var(--reader-map-switch-width);
+  border-radius:999px;
+  color:var(--ms-ink);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-switch > .mapsmith-switch-knob {
+  left:3px;
+  width:var(--reader-map-switch-thumb);
+  height:var(--reader-map-switch-thumb);
+  border-radius:50%;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-switch[aria-checked="true"] > .mapsmith-switch-knob {
+  transform:translate(calc(var(--reader-map-switch-width) - var(--reader-map-switch-thumb) - 8px),-50%);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-search.is-open > .mapsmith-search {
+  border-radius:var(--reader-search-control-radius);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-map-search > .mapsmith-results {
+  border-radius:16px;
+  scrollbar-width:thin;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-rail[data-dndwiki-note-card] {
+  --note-card-background:var(--reader-note-popover-paper);
+  --note-card-text:var(--reader-ink);
+  --note-card-border:var(--reader-rule);
+  --reader-note-popover-header-start:4px;
+  --reader-map-sheet-margin:max(12px,calc((100% - 56rem) / 2));
+  inset-inline:var(--reader-map-sheet-margin)!important;
+  max-height:min(max(0px,calc(100% - var(--note-card-start))),var(--mapsmith-note-card-height,56%));
+  color-scheme:light;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] [data-dndwiki-note-card] > .mapsmith-note-content {
+  display:block;
+  padding:var(--reader-note-popover-inset);
+  font-family:inherit;
+  scrollbar-color:var(--reader-rule) transparent;
+}
+
+.mapsmith .dndwiki-mapsmith-note-document > .dndwiki-page {
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+}
+
+@media (max-width:760px) {
+  .mapsmith[data-dndwiki-mapsmith-viewer-page] {
+    --reader-map-edge:1px;
+  }
+}
+
+/* Mapsmith takes the pin fill and outline from the reader's configured map
+   copy. Glyph metrics and interaction strokes come from the wiki controls. */
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-pin > svg {
+  width:var(--reader-search-control-glyph-size);
+  height:var(--reader-search-control-glyph-size);
+  stroke-width:var(--reader-icon-stroke);
+  transition:stroke-width var(--reader-icon-out-speed) var(--reader-icon-easing);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-canvas button.mapsmith-pin:is(
+  :hover:not([data-reader-touch] *),:focus-visible,:active,.is-selected
+) {
+  background:var(--ms-sage);
+  border-color:currentColor;
+  border-width:calc(var(--reader-search-control-glyph-size) * var(--reader-icon-hover-stroke) / 24);
+  filter:var(--pin-shadow,none);
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-pin:focus-visible {
+  outline-color:currentColor;
+}
+
+.mapsmith[data-dndwiki-mapsmith-viewer-page] .mapsmith-pin:is(
+  :hover:not([data-reader-touch] *),:focus-visible,:active,.is-selected
+) > svg {
+  stroke-width:var(--reader-icon-hover-stroke);
+  transition-duration:var(--reader-icon-in-speed);
+}
