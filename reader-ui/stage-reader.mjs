@@ -126,11 +126,16 @@ const files = await Promise.all(Object.entries(release.files).map(async ([path, 
   return { path, content };
 }));
 const revision = fingerprint(snapshotBytes).slice(0, 20);
+// Identify this exact artifact at the public domain even on workflow-only
+// releases, when the snapshot digest is identical to the previous release.
+const deployment = process.env.DNDWIKI_DEPLOYMENT_SHA;
+if (deployment !== undefined) assert.match(deployment, /^[a-f0-9]{40}$/);
+const deploymentAttribute = deployment ? ` data-reader-deployment="${deployment}"` : '';
 for (const { path, content } of files) {
   const output = join(site, path);
   await mkdir(dirname(output), { recursive: true });
   const assembled = path === 'index.html' ? content
-    .replace('<html ', `<html data-reader-snapshot-revision="${revision}"${tomatoAttribute} `)
+    .replace('<html ', `<html data-reader-snapshot-revision="${revision}"${deploymentAttribute}${tomatoAttribute} `)
     .replace('</head>', `<link rel="preload" as="fetch" crossorigin="anonymous" href="./dndwiki.snapshot.json?v=${revision}">\n</head>`) : content;
   await writeFile(output, assembled, 'utf8');
 }

@@ -4,6 +4,8 @@ GitHub Pages stages the approved Browser Lab reader over a disposable copy of th
 
 The Obsidian publisher continues to own the campaign snapshot, notes, assets and tracked `site/` tree. The Pages build fingerprints the current snapshot for the reader cache and derives lossless map tiles from the current published assets. It serves the original assets at their existing URLs.
 
+The production entry page identifies the exact campaign commit in `data-reader-deployment` and its snapshot in `data-reader-snapshot-revision`. These can be checked on the public domain independently of the deployment status. Once a release starts staging, it can finish while further edits accumulate. GitHub retains one waiting deployment. If an old event takes that slot, the workflow requests current main again so the artifact and GitHub's recorded commit agree. Domain observation runs outside the deployment queue.
+
 The live reader uses the existing tomato notification service configured in `release.json`. The service accepts throws from the live wiki and applies the campaign’s daily notification limit.
 
 ## Updating and rolling back
